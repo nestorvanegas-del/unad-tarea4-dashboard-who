@@ -5,7 +5,10 @@ Dashboard interactivo en **Streamlit** construido a partir del Análisis Explora
 El análisis integra normalización de encabezados, imputación jerárquica de valores faltantes (mediana por país y respaldo por nivel de desarrollo), métricas descriptivas dinámicas, tres visualizaciones interactivas del EDA, validación estadística mediante prueba *t* de Welch y una narrativa ejecutiva estructurada para audiencias no técnicas.
 
 ## Enlace al dashboard publicado
-* **Streamlit Community Cloud:** `[URL_DE_STREAMLIT]`
+* **Streamlit Community Cloud:** [Esperanza de Vida Mundial (OMS 2000–2015) · Streamlit](https://unad-tarea4-dashboard-who-pqs9gn37rkds8e7duryd7y.streamlit.app/)
+
+## Vista previa del dashboard
+![Vista previa del dashboard](assets/dashboard_preview.png)
 
 ## Hallazgos principales del EDA
 * **Brecha por nivel de desarrollo:** Los países desarrollados (`Developed`) presentan una esperanza de vida promedio significativamente superior a la de los países en desarrollo (`Developing`), diferencia respaldada por la prueba *t* de Welch.
@@ -16,5 +19,5 @@ El análisis integra normalización de encabezados, imputación jerárquica de v
 ## Instalación y ejecución local
 1. Clonar el repositorio:
    ```bash
-   git clone [https://github.com/nestorvanegas-del/unad-tarea4-dashboard-who.git](https://github.com/nestorvanegas-del/unad-tarea4-dashboard-who.git)
+   git clone https://github.com/nestorvanegas-del/unad-tarea4-dashboard-who.git
    cd unad-tarea4-dashboard-who
